@@ -1,4 +1,4 @@
-```
+```yml
 instances:
     # The dedotaded wam allocated to the servers. This can be modified by the Instance object.
     # Xmx is the maximum amount allocated. Xmx should always be greater than or equal to Xms.
