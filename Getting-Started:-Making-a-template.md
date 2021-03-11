@@ -34,3 +34,4 @@ save: false
 # Add additional command arguments.
 command-arguments: []
 ```
+The save feature will remember the server. Good for something like a Creative or Factions server. Where as not saving it would be for like a hub or minigame where the server doesn't need to remember changes to the world.
