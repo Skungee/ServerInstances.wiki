@@ -1,3 +1,4 @@
+https://github.com/Skungee/ServerInstances/blob/master/src/main/resources/serverinstances-configuration.yml
 ```yml
 instances:
     # The dedotaded wam allocated to the servers. This can be modified by the Instance object.
