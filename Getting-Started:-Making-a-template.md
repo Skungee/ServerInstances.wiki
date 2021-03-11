@@ -35,3 +35,5 @@ save: false
 command-arguments: []
 ```
 The save feature will remember the server. Good for something like a Creative or Factions server. Where as not saving it would be for like a hub or minigame where the server doesn't need to remember changes to the world.
+
+And lastly the template needs to have the ServerInstancesBootloader jar in the plugins folder to allow for ServerInstances on the Bungeecord to control the Spigot server. https://github.com/Skungee/ServerInstancesBootloader/releases
