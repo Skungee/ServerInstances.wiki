@@ -1,2 +1,36 @@
 Every server instance uses what is called a "template" this is a folder which contains your server. ServerInstances will clone this or save it depending on the setting each time the API calls to make a new instance.
 
+So lets start with making an Example template.
+We add all our plugins and worlds into ServerInstances/instances/templates/Example
+
+Now we have to add our template-configuration.yml
+```yaml
+# The MOTD of the server from this template.
+motd: "This is my example server instance template"
+
+# If the server should have the restricted bungeecord option.
+restricted: false
+
+# The internal name of this template.
+name: "example"
+
+# Set the exact port to run this template on.
+port: 25571
+
+# Total memory allocation pool of this template's servers.
+# M = mb G = gb
+xmx: "512M"
+
+# Startup memory allocation pool of this template's servers.
+# M = mb G = gb
+xms: "256M"
+
+# The jar name to look for and execute.
+jar-name: "paper.jar"
+
+# If the server should save so ServerInstance can start it again as it left off.
+save: false
+
+# Add additional command arguments.
+command-arguments: []
+```
