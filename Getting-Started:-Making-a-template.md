@@ -3,7 +3,7 @@ Every server instance uses what is called a "template" this is a folder which co
 So lets start with making an Example template.
 We add all our plugins and worlds into ServerInstances/instances/templates/Example
 
-Now we have to add our template-configuration.yml
+Now we have to add our template-configuration.yml into the same location as our server jar
 ```yaml
 # The MOTD of the server from this template.
 motd: "This is my example server instance template"
